@@ -22,6 +22,8 @@ To create a 3D model from given orthographic projection.
 4. Change the workspace to 3D Modeling using the workspace switcher.
 5. Select the Top View and set the drawing limits according to the given dimensions.
 
+<img width="288" height="302" alt="edm (12)" src="https://github.com/user-attachments/assets/aa218faa-ca55-4993-95c5-21a2b5cc4d45" />
+
 ### Creating the Base Profile
 
 1. Select the XY Plane and use the RECTANGLE command to draw the base profile.
@@ -37,6 +39,8 @@ To create a 3D model from given orthographic projection.
 3. Set the outer arch radius to 110 mm (R110) as specified in the drawing.
 4. Draw the inner rectangular opening with a width of 120 mm using the RECTANGLE command.
 5. Maintain the base thickness as 30 mm and check the overall height as 110 mm.
+
+<img width="617" height="617" alt="edm (7)" src="https://github.com/user-attachments/assets/02b7373b-1475-4215-b613-b8d478d84bf0" />
 
 ### Creating the 3D Solid Model
 
@@ -54,6 +58,8 @@ To create a 3D model from given orthographic projection.
 4. Draw the middle hole at the centre position and set its diameter as Ø20 mm.
 5. Use the CYLINDER and SUBTRACT commands to create the required holes through the solid.
 
+<img width="1051" height="602" alt="EDM" src="https://github.com/user-attachments/assets/5377b121-9449-4a5b-8383-7c22e6e37415" />
+
 ### Creating the Inner Opening and Finishing
 
 1. Select the inner opening area and check its width as 120 mm.
@@ -69,6 +75,8 @@ To create a 3D model from given orthographic projection.
 3. Verify the arch radius as R110 mm and rounded end radius as R60 mm.
 4. Check the hole diameters as Ø40 mm and Ø20 mm, and verify the inner opening width as 120 mm.
 5. Change the visual style to Shaded with Edges and inspect the model using different 3D views.
+
+<img width="466" height="380" alt="edm (13)" src="https://github.com/user-attachments/assets/158aa321-ad69-486e-93bd-d7277625a34d" />
 
 ### Saving the Final 3D Model
 
