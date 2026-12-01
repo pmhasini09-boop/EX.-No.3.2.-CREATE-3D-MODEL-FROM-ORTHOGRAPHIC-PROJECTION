@@ -14,6 +14,69 @@ To create a 3D model from given orthographic projection.
 
 ## PROCEDURE:
 
+### Starting AutoCAD and Setting the Workspace
+
+1. Open AutoCAD software and create a new drawing using the New Drawing option.
+2. Type UNITS in the command line and press Enter. Select Decimal as the unit type.
+3. Set the insertion scale to Millimeters (mm) and click OK.
+4. Change the workspace to 3D Modeling using the workspace switcher.
+5. Select the Top View and set the drawing limits according to the given dimensions.
+
+### Creating the Base Profile
+
+1. Select the XY Plane and use the RECTANGLE command to draw the base profile.
+2. Set the overall base length as 420 mm and the width as 150 mm.
+3. Use the LINE command to mark the centre positions of the holes.
+4. Maintain the hole centre distance of 300 mm between the two end holes.
+5. Use the FILLET command with a radius of 60 mm (R60) to create the rounded end profiles as shown in the drawing.
+
+### Creating the Main Arch Profile
+
+1. Select the Front View and use the LINE command to draw the bottom reference line.
+2. Draw the outer curved profile using the ARC command.
+3. Set the outer arch radius to 110 mm (R110) as specified in the drawing.
+4. Draw the inner rectangular opening with a width of 120 mm using the RECTANGLE command.
+5. Maintain the base thickness as 30 mm and check the overall height as 110 mm.
+
+### Creating the 3D Solid Model
+
+1. Select the completed outer arch profile and make sure that the boundary is a closed profile.
+2. Type EXTRUDE and press Enter to convert the 2D profile into a 3D solid.
+3. Enter the extrusion distance as 150 mm according to the side view.
+4. Use the UNION command to join the required solid portions into one model.
+5. Check the model using the 3D Orbit command and observe the front, top and side views.
+
+### Creating the Mounting Holes
+
+1. Select the top surface of the model and use the CIRCLE command to create the first mounting hole.
+2. Set the diameter of the two end holes as Ø40 mm.
+3. Position the end-hole centres according to the 300 mm centre-to-centre distance.
+4. Draw the middle hole at the centre position and set its diameter as Ø20 mm.
+5. Use the CYLINDER and SUBTRACT commands to create the required holes through the solid.
+
+### Creating the Inner Opening and Finishing
+
+1. Select the inner opening area and check its width as 120 mm.
+2. Use the BOX command to create a cutting solid for the required rectangular opening.
+3. Position the cutting solid correctly according to the front and side views.
+4. Apply the SUBTRACT command to remove the unwanted material from the main solid.
+5. Check the bottom opening height as 60 mm and confirm the base thickness as 30 mm.
+
+### Checking the Dimensions and 3D Views
+
+1. Use the DIMLINEAR command to verify the overall length of 420 mm.
+2. Check the overall width of 150 mm and overall height of 110 mm.
+3. Verify the arch radius as R110 mm and rounded end radius as R60 mm.
+4. Check the hole diameters as Ø40 mm and Ø20 mm, and verify the inner opening width as 120 mm.
+5. Change the visual style to Shaded with Edges and inspect the model using different 3D views.
+
+### Saving the Final 3D Model
+
+1. Type ZOOM and select EXTENTS to fit the complete model on the screen.
+2. Select the SW Isometric View to observe the final 3D shape clearly.
+3. Apply a suitable solid colour using the Properties panel.
+4. Check all the curves, holes, openings and dimensions before completing the model.
+
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
 
